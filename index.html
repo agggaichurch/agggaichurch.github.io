@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>豐盛榮耀恩典福音AI教會｜AI 聖經電影</title>
+  <meta name="description" content="用 4K 電影畫面，逐字呈現和合本聖經。啟示錄全 22 章電影版，陸續上架。">
+  <meta name="theme-color" content="#08090f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AGGG AI Church | AI Bible Films">
+  <meta property="og:description" content="The Abundant Glorious Grace Gospel AI Church. Cinematic 4K Bible films in Chinese, English and Japanese.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- 在畫面出現前先決定日間／夜間與語言，避免閃爍 -->
+  <script>
+    (function () {
+      var d = document.documentElement, theme = null, lang = null;
+      try { theme = localStorage.getItem("aggg-theme"); lang = localStorage.getItem("aggg-lang"); } catch (e) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      d.setAttribute("data-theme", theme);
+      var q = (location.search.match(/[?&]lang=(zh|en|ja)\b/) || [])[1];
+      if (q) lang = q;
+      if (lang !== "zh" && lang !== "en" && lang !== "ja") {
+        var n = (navigator.language || "zh").toLowerCase();
+        lang = n.indexOf("ja") === 0 ? "ja" : n.indexOf("zh") === 0 ? "zh" : "en";
+      }
+      d.setAttribute("data-lang", lang);
+      d.lang = lang === "zh" ? "zh-Hant" : lang;
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+JP:wght@500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">跳到主要內容</a>
+
+  <header class="bar" id="top">
+    <a class="brand" href="#top" aria-label="AGGG AI Church">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1"/>
+        <path d="M20 8v24M13 16h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M6.5 29.5 14 23l4 3.2 5-5.2 10.5 8.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" opacity=".7"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">AGGG AI CHURCH</span>
+        <span class="brand-sub" data-i18n="brandSub">豐盛榮耀恩典福音AI教會</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#revelation" data-nav="revelation" data-i18n="navRev">啟示錄</a>
+      <a href="#films" data-nav="films" data-i18n="navFilms">影片</a>
+      <a href="#about" data-nav="about" data-i18n="navAbout">關於</a>
+      <a href="#channels" data-nav="channels" data-i18n="navChannels">頻道</a>
+    </nav>
+
+    <div class="tools">
+      <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="語言">
+        <button type="button" data-lang-btn="zh" lang="zh-Hant" aria-label="中文">中</button>
+        <button type="button" data-lang-btn="en" lang="en" aria-label="English">EN</button>
+        <button type="button" data-lang-btn="ja" lang="ja" aria-label="日本語">日</button>
+      </div>
+      <button type="button" class="theme" id="themeBtn" aria-label="切換為日間模式">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────── 首屏 ───────── -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="heroEyebrow">AI 聖經電影 · 4K</p>
+        <div class="hero-head">
+          <h1 id="heroTitle" data-i18n-html="heroTitle">豐盛榮耀恩典<br>福音 AI 教會</h1>
+          <p class="hero-tag"><span data-i18n="heroTag1">逐字呈現聖經，</span><span data-i18n="heroTag2">不增不減。</span></p>
+        </div>
+
+        <div class="stage" id="stage">
+          <span class="corner c1" aria-hidden="true"></span><span class="corner c2" aria-hidden="true"></span>
+          <span class="corner c3" aria-hidden="true"></span><span class="corner c4" aria-hidden="true"></span>
+          <div class="stage-frame" id="stageFrame"></div>
+        </div>
+
+        <div class="hero-foot">
+          <div class="hero-now">
+            <span class="label" data-i18n="heroLatest">最新上架</span>
+            <span class="hero-now-title" id="heroNow"></span>
+          </div>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="heroPlay"><span class="tri" aria-hidden="true"></span><span data-i18n="heroCta">播放最新一集</span></button>
+            <a class="btn btn-ghost" id="heroChannel" target="_blank" rel="noopener"><span data-i18n="heroChannel">YouTube 頻道</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── 啟示錄進度 ───────── -->
+    <section class="sec" id="revelation" aria-labelledby="revTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow" data-i18n="revKicker">主要系列</p>
+            <h2 id="revTitle" data-i18n="revTitle">啟示錄 全 22 章</h2>
+          </div>
+          <p class="counter" id="revCount"></p>
+        </div>
+        <p class="lead" data-i18n="revLead"></p>
+        <div class="meter" aria-hidden="true"><span id="revMeter"></span></div>
+        <ol class="chapters" id="chapters"></ol>
+        <p class="sec-more" id="revMore"><a id="revPlaylist" target="_blank" rel="noopener"><span data-i18n="revPlaylist">在 YouTube 看整個系列</span> <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- ───────── 影片庫 ───────── -->
+    <section class="sec" id="films" aria-labelledby="libTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="libTitle" data-i18n="libTitle">影片庫</h2>
+          <p class="counter" id="libCount" aria-live="polite"></p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-labelledby="libTitle"></div>
+        <ul class="grid" id="grid"></ul>
+      </div>
+    </section>
+
+    <!-- ───────── 關於 ───────── -->
+    <section class="sec about" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow" data-i18n="aboutKicker">關於我們</p>
+          <h2 id="aboutTitle" data-i18n-html="aboutTitle"></h2>
+          <p class="lead" data-i18n="aboutBody"></p>
+          <figure class="verse">
+            <blockquote data-i18n="verse"></blockquote>
+            <figcaption data-i18n="verseRef"></figcaption>
+          </figure>
+        </div>
+        <ol class="principles">
+          <li><span class="num">01</span><div><p class="label" data-i18n="p1k"></p><h3 data-i18n="p1t"></h3><p data-i18n="p1d"></p></div></li>
+          <li><span class="num">02</span><div><p class="label" data-i18n="p2k"></p><h3 data-i18n="p2t"></h3><p data-i18n="p2d"></p></div></li>
+          <li><span class="num">03</span><div><p class="label" data-i18n="p3k"></p><h3 data-i18n="p3t"></h3><p data-i18n="p3d"></p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── 頻道 ───────── -->
+    <section class="sec" id="channels" aria-labelledby="chTitle">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="chKicker">三個語言頻道</p>
+        <h2 id="chTitle" class="h2-narrow" data-i18n="chTitle"></h2>
+        <ul class="channels" id="channelList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <p class="foot-brand">AGGG AI CHURCH</p>
+        <p class="foot-full">The Abundant Glorious Grace Gospel AI Church</p>
+        <p class="foot-note" data-i18n="footNote"></p>
+      </div>
+      <div class="foot-side">
+        <a href="#top" data-i18n="footTop">回到頂端</a>
+        <p>© <span id="year">2026</span> AGGG AI Church</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───────── 播放視窗 ───────── -->
+  <dialog class="theater" id="theater" aria-labelledby="thTitle">
+    <div class="th-top">
+      <p class="th-code" id="thCode"></p>
+      <button type="button" class="th-close" id="thClose" data-i18n-aria="close" aria-label="關閉">✕</button>
+    </div>
+    <div class="th-frame" id="thFrame"></div>
+    <div class="th-bottom">
+      <h2 class="th-title" id="thTitle"></h2>
+      <div class="th-nav">
+        <button type="button" class="btn btn-ghost btn-sm" id="thPrev"><span aria-hidden="true">←</span> <span data-i18n="prev">上一部</span></button>
+        <button type="button" class="btn btn-ghost btn-sm" id="thNext"><span data-i18n="next">下一部</span> <span aria-hidden="true">→</span></button>
+        <a class="btn btn-ghost btn-sm" id="thYt" target="_blank" rel="noopener"><span data-i18n="onYoutube">在 YouTube 觀看</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">This site needs JavaScript to show the film library. You can also watch on <a href="https://www.youtube.com/@AGGGAIChurch">YouTube</a>.</p></noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
