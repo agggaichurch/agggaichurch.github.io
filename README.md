@@ -1,4 +1,4 @@
-# agggaichurch-website
+# agggaichurch.github.io
 
 豐盛榮耀恩典福音AI教會（AGGG AI Church）官方網站。純靜態網頁，不需要建置工具，放上 GitHub Pages 就能運作。
 
@@ -30,9 +30,9 @@
 
 ## 發布到 GitHub Pages
 
-1. 把這個資料夾的內容上傳到 `agggaichurch/agggaichurch-website` 的 `main` 分支
+1. 把這個資料夾的內容上傳到 `agggaichurch/agggaichurch.github.io` 的 `main` 分支
 2. 到 repo 的 **Settings → Pages**，Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾選 `/ (root)`
-3. 約一分鐘後網站會出現在 `https://agggaichurch.github.io/agggaichurch-website/`
+3. 約一分鐘後網站會出現在 `https://agggaichurch.github.io/`
 
 ## 本機預覽
 
