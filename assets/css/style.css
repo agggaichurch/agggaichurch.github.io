@@ -184,24 +184,23 @@ h2 { font-size: clamp(28px, 3.6vw, 44px); line-height: 1.25; letter-spacing: .01
 .hero .eyebrow { text-align: center; }
 
 .hero-head {
-  display: flex; align-items: center; justify-content: center;
-  gap: clamp(18px, 3vw, 36px);
+  display: flex; flex-direction: column; align-items: center;
+  gap: 12px; text-align: center;
   margin: 14px 0 clamp(24px, 3.5vw, 40px);
 }
+/* 標題維持一行；字級依各語言的字數隨螢幕縮放 */
 .hero h1 {
-  font-size: clamp(30px, 4.6vw, 58px);
-  line-height: 1.18; letter-spacing: .04em;
-  text-align: right;
+  font-size: min(6.4vw, 58px);
+  line-height: 1.25; letter-spacing: .04em;
+  white-space: nowrap;
 }
-:root[data-lang="en"] .hero h1 { letter-spacing: .01em; }
+:root[data-lang="ja"] .hero h1 { font-size: min(5.2vw, 58px); }
+:root[data-lang="en"] .hero h1 { font-size: min(4.4vw, 56px); letter-spacing: .01em; }
 .hero-tag {
-  display: flex; flex-direction: column;
-  padding-left: clamp(18px, 3vw, 36px);
-  border-left: 1px solid var(--line-strong);
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .6em;
   color: var(--gold);
   font-size: clamp(13px, 1.25vw, 15px);
   letter-spacing: .18em; line-height: 2;
-  flex: none; max-width: 46%;
 }
 :root[data-lang="en"] .hero-tag { text-transform: uppercase; letter-spacing: .16em; }
 
@@ -486,9 +485,8 @@ span.chap { border-style: dashed; }
 
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 32px); }
-  .hero-head { flex-direction: column; gap: 14px; }
-  .hero h1 { text-align: center; }
-  .hero-tag { border-left: 0; padding-left: 0; max-width: none; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0 .6em; text-align: center; }
+  /* 英文名稱太長，手機上允許換行 */
+  :root[data-lang="en"] .hero h1 { font-size: 30px; line-height: 1.18; white-space: normal; }
   .stage { padding: 7px; }
   .corner { width: 14px; height: 14px; }
   .hero-actions { width: 100%; }
